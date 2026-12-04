@@ -2,7 +2,7 @@
 
 A lightweight collaborative document editor: Next.js, TypeScript, TipTap, Postgres.
 
-**Live URL:** _add after deploying_
+**Live URL:** https://ajaia-docs-three-phi.vercel.app/
 
 ## Run locally
 Requires Node 20.9+ (developed on Node 22). No database setup needed.
